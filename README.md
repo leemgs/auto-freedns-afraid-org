@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/repo-logo.svg" alt="auto-freedns-afraid-org logo" width="100%">
+</p>
+
 # auto-freedns-afraid-org
 Automatically log-in for account and sub-domain at freedns.afraid.org
 
