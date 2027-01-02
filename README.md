@@ -3,6 +3,9 @@
 </p>
 
 # auto-freedns-afraid-org
+
+> 📊 **Docs & visual dashboard:** [docs/README.md](docs/README.md) — repository dashboard, the two script flows and the install/check steps generated from this repository's own files.
+
 Automatically log-in for account and sub-domain at freedns.afraid.org
 
 Two small Bash scripts, meant to be run from cron, that keep a
